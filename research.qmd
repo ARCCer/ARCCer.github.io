@@ -107,8 +107,6 @@ This paper examines how workload shapes online service agents' allocation betwee
 
 **Methods and setting:** large-scale operational data analysis; control-function approach with instrumental variables; mediation analysis; textual analysis using LDA and LLM-based measures; live-chat customer service operations.
 
-::: {.paper-links}
-:::
 :::
 :::
 :::

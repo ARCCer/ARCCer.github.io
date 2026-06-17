@@ -119,8 +119,6 @@ Yiwei Wang\*, **Chuan Zhu**\*, Tianjun Feng, Lauren Xiaoyuan Lu, and Bingxin Jia
 
 **Chuan Zhu**, Tom Fangyun Tan, and Tianjun Feng.
 
-::: {.paper-links}
-:::
 :::
 :::
 
