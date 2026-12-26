@@ -1,150 +1,94 @@
 ---
-title: "Research & Publications | Chuan (River) Zhu"
-page-layout: full
-title-block-banner: false
-description: "Research agenda and working papers by Chuan (River) Zhu on generative AI, AI agents, service operations, platform operations, human-AI collaboration, and empirical operations management."
-author: "Chuan (River) Zhu"
-keywords:
-  - generative AI
-  - AI agents
-  - service operations
-  - platform operations
-  - human-AI collaboration
-  - field experiments
-  - causal inference
-  - empirical operations management
+title: "Research Philosophy and Agenda"
+description: "Chuan Zhu’s research in empirical operations management examines how people allocate effort, how technology changes work and what performance measures reveal about service quality."
 ---
 
-::: {.home-page}
+::: {.home-page .research-page}
+::: {.page-intro}
+# Research Philosophy {#research-philosophy}
 
-::: {.content-band}
-<div class="eyebrow">Research & Publications</div>
+::: {.epigraphs}
+<figure>
+<blockquote cite="https://mathshistory.st-andrews.ac.uk/Extras/Von_Neumann_Part_2/">
+<p>“&hellip; the only remedy seems to me to be the rejuvenating return to the source: the re-injection of more or less directly empirical ideas.”</p>
+</blockquote>
+<figcaption>John von Neumann, <cite><a href="https://mathshistory.st-andrews.ac.uk/Extras/Von_Neumann_Part_2/#:~:text=the%20rejuvenating%20return%20to%20the%20source">The Mathematician</a></cite> (1947)</figcaption>
+</figure>
 
-# Research Agenda
-
-My research examines human-AI work allocation and decision authority in service operations. I study how AI, GenAI, and AI agents reshape work in service systems and digital platforms, with a focus on human-AI collaboration and service performance.
-
-The agenda is empirical and field-grounded. I use field experiments, platform data, causal inference, machine learning, and LLM-based text analysis to study how firms should design, evaluate, and govern AI-enabled operations.
-
-::: {.hero-links}
-[Research Streams](#research-streams){.link-button}
-[Working Papers](#working-papers){.link-button}
-[Selected Projects](#selected-projects){.link-button}
-[Presentations](#selected-presentations){.link-button}
-:::
-:::
-
-::: {.content-band .philosophy-band}
-## Research Philosophy
-
-::: {.philosophy-note}
-I take inspiration from von Neumann's view that formal disciplines stay vital when they repeatedly return to their empirical sources. Models, methods, and metrics are most useful when they are replenished by ideas drawn from reality.
-
-朱熹说：“问渠哪得清如许，为有源头活水来。” 对我而言，这句诗表达了同样的研究观：学术问题的清澈与生命力，来自对现实问题和未来发展的持续思考。
+<figure>
+<blockquote cite="https://www.gushiwen.cn/shiwenv_4c1364cb1da5.aspx">
+<p lang="zh" class="verse">问渠哪得清如许，为有源头活水来。</p>
+<p class="translation">What keeps the pond so clear? Fresh water flows in from its source.</p>
+</blockquote>
+<figcaption>Zhu Xi · <span lang="zh">朱熹<a href="https://www.gushiwen.cn/shiwenv_4c1364cb1da5.aspx">《观书有感·其一》</a></span></figcaption>
+</figure>
 :::
 
-This perspective shapes how I study AI-enabled operations. AI changes operations not only by automating tasks, but also by changing who observes problems, who intervenes, who bears responsibility for service failures, and how platforms allocate scarce human attention. My research begins from this operational view of AI systems.
+::: {.philosophy}
+I take inspiration from John von Neumann's view that formal disciplines stay vital when they repeatedly return to their empirical sources. Models, methods, and metrics are most useful when they are replenished by ideas drawn from reality.
 
-Rather than treating AI performance as a standalone technical outcome, I study how AI interacts with process design, worker behavior, customer experience, and platform governance. This is especially important in service operations, where outcomes often depend on both visible customer-facing interaction and less visible resolution work.
+[对我而言，朱熹的这句诗表达了同样的研究观：学术问题的清澈与生命力，来自对现实问题和未来发展的持续思考。]{lang="zh"}
 
-My goal is to develop evidence that is useful for both academic theory and managerial decision-making: when AI agents should act autonomously, when humans should intervene, how organizations should measure service performance, and how platforms can design more reliable human-AI operating systems.
+For me, the “fresh water” in Zhu Xi's poem comes from sustained attention to the problems people face today and the changes that will shape their decisions tomorrow. I want my research to contribute to theory and to help managers make better decisions as those problems evolve.
 :::
 
-::: {.content-band}
-## Research Streams
-
-::: {.stream-grid}
-::: {.stream-card}
-### GenAI and Service Operations
-
-I study how GenAI changes service processes, including customer service speed, quality, escalation, and recovery, using customer-service operations as an empirical setting.
-:::
-
-::: {.stream-card}
-### AI Agents and Platform Operations
-
-I examine how agentic AI systems operate inside platform-mediated service environments, including Alibaba Taobao customer service operations.
-:::
-
-::: {.stream-card}
-### Human-AI Collaboration in Operational Systems
-
-I study human-in-the-loop intervention, AI failure recovery, intervention timing, and worker effort in hybrid service systems where AI and human workers share responsibility for outcomes.
-:::
+::: {.profile-links}
+[Research agenda](#research-agenda) [Working papers](#working-papers) [Conferences](#selected-presentations)
 :::
 :::
 
 ::: {.content-band}
-## Working Papers
+## Research Agenda {#research-agenda}
 
-::: {.paper-list}
-::: {.paper-entry}
-<div class="paper-meta">(Job Market paper, *co-first authorship), major revision at <em>Operations Research</em></div>
+::: {#research-streams}
+I study how the design of work shapes operational performance. Firms decide how to staff a team, route tasks and introduce technology. Workers then decide where to direct their attention, which problems to investigate and when to intervene. My research in empirical operations management examines how these decisions interact.
 
-### Agentic AI and Human-in-the-Loop Interventions: Field Experimental Evidence from Alibaba's Customer Service Operations
+I often start with a performance measure that admits more than one explanation. A shorter conversation could mean that a problem was easier to solve or that a customer gave up. Working with industry partners helps me identify which decisions could produce the same pattern and what evidence would distinguish them.
 
-Yiwei Wang\*, **Chuan Zhu**\*, Tianjun Feng, Lauren Xiaoyuan Lu, and Bingxin Jia.
-
-- **Third Prize, 2026 INFORMS Service Science Best Student Paper Competition.**
-- **Best Paper Nominee, CIST 2026.**
-
-This paper uses a randomized field experiment involving 647 workers and approximately 681,000 customer-service chats at Alibaba Taobao. It finds that agentic AI reduces average chat duration but may lower customer ratings. Descriptive post-escalation analyses show more favorable outcomes after technical than emotional escalations, with differences in intervention timing and human effort.
-
-**Methods and setting:** randomized field experiment; causal inference using large-scale customer service operational data; LLM annotation; Alibaba Taobao customer service operations.
-
-::: {.paper-links}
-[SSRN author page](https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=11527448)
-[arXiv abstract](https://arxiv.org/abs/2605.14830)
-[Paper PDF](papers/Agentic%20AI%20and%20Human-in-the-Loop%20Interventions_2026-0511_corrected-original.pdf)
+My current papers examine two ways that effort shifts. In the [Taobao experiment](#agentic-ai-in-customer-service-operations), we follow the effects of automation across the different tasks a worker handles. In the [workload study](#workload-and-effort-allocation-in-online-service), we look inside a single interaction to see how workers divide their effort. A question I want to pursue across settings is how firms can recognize when an improvement in one part of a process comes at a cost elsewhere.
 :::
 :::
 
-::: {.paper-entry}
-<div class="paper-meta">Working paper</div>
+::: {.content-band}
+## Working papers
 
-### Talk the Talk and Walk the Walk: An Empirical Study of Front-Office Communication and Back-Office Problem Solving Under Workload Pressure
+::: {#selected-projects .paper-list}
+::: {#agentic-ai-in-customer-service-operations .paper-entry}
+{{< include _includes/_agentic.qmd >}}
 
-**Chuan Zhu**, Tom Fangyun Tan, and Tianjun Feng.
+**Contribution.** We study what changes when people move from serving customers directly to supervising AI agents for part of their workload. Automation has spillovers to the work people retain. And when a worker takes over from an AI agent, the prospects for resolving the problem appear to depend on what has already happened in the conversation.
 
-This paper examines how workload changes agents' within-session allocation between front-office communication and back-office problem solving at a large Chinese e-commerce platform. The analyzed sample contains 3,965,028 sessions handled by 7,004 agents. Workload has a U-shaped relationship with the share of effort devoted to communication, and this allocation helps explain service speed, customer ratings, and retrials. Textual analyses distinguish the benefits of effective interaction from the crowding out of substantive problem solving. Counterfactual estimates suggest that rebalancing effort can improve all three outcomes without additional capacity.
+**Field experiment.** On Alibaba's Taobao platform, 647 workers were randomly assigned either to supervise AI on eligible chats while handling the rest themselves or to handle all chats themselves. Across 680,676 chats, AI deployment shortened both types of chat on average. The overall customer rating masked two opposing effects. Relative to the control group, ratings fell by 0.412 points on AI-eligible chats and rose by 0.091 points on the remaining chats.
 
-**Methods and setting:** service records, clickstream data, and chat transcripts; instrumental-variable control-function estimation; nonlinear mediation and counterfactual analysis; LDA-based problem-centeredness and LLM-based interaction-quality measures; after-sales live-chat customer service.
+**Human intervention.** We matched chats that workers took over to similar chats handled entirely by people. After technical failures, we found no statistically significant differences in ratings or repeat requests. After the system detected customer frustration, ratings were lower and repeat requests more frequent. These handoff comparisons are descriptive because only AI deployment was randomized.
 
+{{< include _includes/_recognition.qmd >}}
+:::
+
+::: {#workload-and-effort-allocation-in-online-service .paper-entry}
+{{< include _includes/_workload.qmd >}}
+
+**Contribution.** Firms design the division of labor between the front and back office. We show that workers also adjust that division within a single customer interaction. By measuring how agents split their effort between communication and problem solving, we identify a mechanism linking workload to service speed, customer ratings and repeat requests.
+
+**Evidence.** We linked activity records and transcripts for 3,965,028 live-chat sessions handled by 7,004 agents at a Chinese e-commerce platform. As agents took on more simultaneous chats, the share of active effort devoted to communication initially fell. At high workloads it rose again because time spent solving problems fell faster than time spent communicating.
+
+**Measuring service quality.** Our estimates put the highest customer ratings at a communication share of about 64%, but the fewest repeat requests within a week at about 53%. A team that focuses only on ratings could therefore miss problems that bring customers back. These estimates describe the trade-off in this setting and depend on the assumptions behind our instrumental-variable analysis.
 :::
 :::
 :::
 
 ::: {.content-band}
-## Selected Projects
+## Conference programs {#selected-presentations}
 
-::: {.paper-list}
-::: {.paper-entry}
-### Agentic AI in Customer Service Operations
+### Agentic AI and Human-in-the-Loop Interventions
 
-This project studies AI-agent deployment with human-in-the-loop supervision in Alibaba Taobao's customer service operations. It connects to the GenAI and Service Operations, AI Agents and Platform Operations, and Human-AI Collaboration streams.
+- [WISE 2026](https://wiseconf2026.github.io/WISE-2026-Program.pdf?v=20261214) · Workshop on Information Systems and Economics, *AI in Organisations and Professional Work*
+- **INFORMS 2026** · Service Science Best Student Paper Competition, Third Prize
+- [CIST 2026](https://cist2026.github.io/program/) · Conference on Information Systems and Technology
+- **POMS Annual Meeting 2026** · Accepted for presentation
+
+### Talk the Talk and Walk the Walk
+
+- **POMS-HK 2026**
 :::
-
-::: {.paper-entry}
-### Workload and Effort Allocation in Online Service
-
-This project studies how service workload affects the allocation of visible customer-facing interaction and less visible resolution work in live-chat customer service operations. It connects to service operations, platform operations, and empirical methods for AI-enabled operations.
-:::
-:::
-:::
-
-::: {.content-band .contact-band}
-## Selected Presentations
-
-### Agentic AI and Human-in-the-Loop Interventions: Field Experimental Evidence from Alibaba's Customer Service Operations
-
-- **INFORMS Annual Meeting, 2026:** Service Science Best Student Paper Competition Finalist Session. Scheduled for November 2, 2026, 2:45-4:00 PM (San Francisco local time), Moscone South 20, Hall E.
-- **POMS Annual Meeting, 2026:** Accepted for presentation.
-- **CIST, 2026:** Accepted for presentation.
-- **WISE, 2026:** Accepted for presentation.
-
-### Talk the Talk and Walk the Walk: An Empirical Study of Front-Office Communication and Back-Office Problem Solving Under Workload Pressure
-
-- **POMS-HK, 2026.**
-:::
-
 :::

@@ -1,0 +1,13 @@
+::: {.paper-meta}
+Job market paper · Major revision at *Operations Research*
+:::
+
+### Agentic AI and Human-in-the-Loop Interventions: Field Experimental Evidence from Alibaba's Customer Service Operations
+
+Yiwei Wang\*, **Chuan Zhu**\*, Tianjun Feng, Lauren Xiaoyuan Lu, and Bingxin Jia.
+
+[\* Equal contribution.]{.note-text}
+
+::: {.paper-links}
+[Paper PDF](papers/Agentic%20AI%20and%20Human-in-the-Loop%20Interventions_2026-0511_corrected-original.pdf) [arXiv abstract](https://arxiv.org/abs/2605.14830)
+:::

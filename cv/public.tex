@@ -1,0 +1,102 @@
+% Website edition. Compile from cv/ with pdflatex -jobname=Chuan_CV public.tex.
+% Only include material intended for public distribution.
+\documentclass[11pt]{article}
+\input{preamble}
+\hypersetup{pdftitle={Chuan Zhu | Curriculum Vitae},pdfauthor={Chuan Zhu},
+  colorlinks=true,urlcolor=[rgb]{0.07,0.34,0.31}}
+\setlist[itemize]{leftmargin=1.3em,topsep=3pt,itemsep=2pt,parsep=0pt}
+\setlength{\parskip}{4pt}
+\titlespacing*{\section}{0pt}{12pt}{5pt}
+\begin{document}
+\linespread{1.08}\selectfont
+\begin{center}
+{\LARGE\bfseries Chuan Zhu}\\[4pt]
+Ph.D. Candidate, School of Management, Fudan University\\
+Shanghai, China \quad $\cdot$ \quad \href{mailto:zhuc21@m.fudan.edu.cn}{zhuc21@m.fudan.edu.cn}\\[3pt]
+\href{https://chuanzhu.site/}{Website} \quad
+\href{https://scholar.google.com/citations?hl=en&user=8fi3wsAAAAAJ}{Google Scholar} \quad
+\href{https://orcid.org/0009-0006-7660-3598}{ORCID} \quad
+\href{https://www.linkedin.com/in/chuan-zhu-86692a169/}{LinkedIn} \quad
+\href{https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=11527448}{SSRN author page}
+\end{center}
+
+\section*{Education}
+\cvdatedline{\textbf{Fudan University}, School of Management}{Expected 2027}
+\cvsubline{Ph.D. in Business Artificial Intelligence}{Shanghai, China}
+Advisor: Tianjun Feng.\\
+Research focus: Human--AI work allocation and decision authority in service operations.
+
+\cvdatedline{\textbf{Northeast Forestry University}}{2018}
+\textit{B.S. in Logistics Engineering}
+
+\section*{Research Interests}
+\textbf{Topics:} Human--AI collaboration, decision authority, service operations and digital platforms.
+
+\textbf{Methods:} Field experiments, causal inference, machine learning and LLM-based text analysis.
+
+\section*{Working Papers}
+\textbf{1. Agentic AI and Human-in-the-Loop Interventions: Field Experimental Evidence from Alibaba's Customer Service Operations}
+
+Yiwei Wang*, \textbf{Chuan Zhu}*, Tianjun Feng, Lauren Xiaoyuan Lu and Bingxin Jia.\\
+\textit{*Equal contribution. Job market paper. Major revision at Operations Research.}
+\quad\href{https://arxiv.org/abs/2605.14830}{arXiv}
+\begin{itemize}
+\item A randomized field experiment on Alibaba's Taobao platform involved 647 workers and 680,676 customer service chats.
+\item AI deployment shortened chats on average and lowered ratings for AI-eligible chats. Descriptive comparisons after handoffs show more favorable outcomes for technical escalations than for emotional ones.
+\item WISE 2026 and CIST 2026: Best Paper Nominee. INFORMS 2026: Third Prize, Service Science Best Student Paper Competition.
+\end{itemize}
+
+\medskip
+\textbf{2. Talk the Talk and Walk the Walk: An Empirical Study of Front-Office Communication and Back-Office Problem Solving Under Workload Pressure}
+
+\textbf{Chuan Zhu}, Tom Fangyun Tan and Tianjun Feng. \textit{Working paper.}
+\begin{itemize}
+\item We link clickstream and transcript data from 3,965,028 live-chat sessions handled by 7,004 agents, using instrumental-variable control-function estimation, nonlinear mediation analysis and text measures based on topic models and large language models.
+\item The share of effort devoted to communication has a U-shaped relationship with workload. Counterfactual estimates suggest that reallocating effort could shorten sessions, improve customer ratings and reduce repeat attempts without additional capacity.
+\end{itemize}
+
+\newpage
+\linespread{1}\selectfont
+\section*{Industry Collaboration and Research Experience}
+\cvdatedline{\textbf{Alibaba Group}, Customer Operations Department}{July 2022 -- Present}
+\cvsubline{Research Scientist, Academic Research Collaboration}{Hangzhou, China}
+\begin{itemize}
+\item Develop algorithms for workforce planning using causal inference and operational records.
+\item Design field experiments with operations teams to evaluate service processes and the division of work between people and AI agents.
+\end{itemize}
+
+\cvdatedline{\textbf{Environmental Defense Fund \& LONGi Green Energy}}{July -- Oct. 2021}
+\cvsubline{Climate Corps Fellow}{Xi'an, China}
+\begin{itemize}
+\item Analyzed supplier carbon-management challenges and compared green supply chain practices.
+\item Developed a plan for supplier training, renewable energy adoption, monitoring and incentives. \href{https://www.longi.com/cn/sustainability/green-supply-chain/}{Project (in Chinese)}
+\end{itemize}
+
+\section*{Conference Presentations}
+\textbf{Agentic AI and Human-in-the-Loop Interventions}
+\begin{itemize}
+\item INFORMS 2026, Service Science Best Student Paper Competition, Third Prize.
+\item WISE 2026 and CIST 2026. Listed in both conference programs.
+\item POMS Annual Meeting 2026. Accepted for presentation.
+\end{itemize}
+\textbf{Talk the Talk and Walk the Walk}
+\begin{itemize}
+\item POMS-HK 2026.
+\end{itemize}
+
+\input{sections/teaching}
+\textbf{Teaching interests:} Operations Management, Service Operations, Business Analytics and AI in Business.
+% Public wording follows the printed programs. Application versions use sections/awards.
+\section*{Honors, Fellowships, and Awards}
+\cvdatedline{\href{https://wiseconf2026.github.io/WISE-2026-Program.pdf?v=20261214}{\textbf{WISE}} --- Best Paper Nominee}{2026}
+\cvdatedline{\href{https://www.informs.org/Recognizing-Excellence/Community-Prizes/Service-Science-Section/IBM-Best-Student-Paper-Award-Competition}{\textbf{INFORMS}} --- Third Prize, Service Science Best Student Paper Competition}{2026}
+\cvdatedline{\href{https://cist2026.github.io/program/}{\textbf{CIST}} --- Best Paper Nominee}{2026}
+\cvdatedline{\textbf{Environmental Defense Fund} --- Climate Corps Fellow}{2021}
+\cvdatedline{\textbf{Fudan University}, School of Management --- Outstanding Academic Scholarship}{2019}
+
+\section*{Research Skills}
+\textbf{AI and machine learning:} LLM-based text analysis and evaluation, NLP, RAG and model adaptation.\\
+\textbf{Programming and tools:} Python, R, Stata, SQL, MATLAB, Gurobi and \LaTeX.
+\vfill
+\hfill{\small Public edition, December 26, 2026}
+\end{document}

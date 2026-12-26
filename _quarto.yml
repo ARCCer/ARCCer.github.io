@@ -10,6 +10,8 @@ project:
   resources:
     - "robots.txt"
     - "assets/Figures/1.jpg"
+    - "assets/Figures/portrait.jpg"
+    - "cv/Chuan_CV.pdf"
     - "papers/Agentic AI and Human-in-the-Loop Interventions_2026-0511_corrected-original.pdf"
     - "!schools/**"
     - "!output/**"
@@ -21,11 +23,12 @@ author: "Chuan (River) Zhu"
 
 website:
   title: "Chuan (River) Zhu"
-  description: "Personal academic website of Chuan (River) Zhu, a PhD researcher studying AI, generative AI, AI agents, service operations, platform operations, human-AI collaboration, and empirical operations management."
+  description: "Chuan Zhu is a Ph.D. candidate at Fudan University conducting research in empirical operations management."
   site-url: "https://chuanzhu.site/"
   repo-url: "https://github.com/ARCCer/ARCCer.github.io"
   open-graph: true
-  twitter-card: true
+  twitter-card:
+    card-style: summary
   navbar:
     left:
       - text: "Home"
@@ -34,7 +37,7 @@ website:
         href: research.qmd
       - text: "Industry"
         href: industry.qmd
-      - text: "Teaching & Service"
+      - text: "Teaching & Honors"
         href: teaching-service.qmd
       - text: "CV"
         href: cv.qmd
@@ -50,6 +53,9 @@ website:
 
 format:
   html:
+    page-layout: full
+    template-partials:
+      - _includes/title-block.html
     theme: cosmo
     css: styles.css
     toc: false

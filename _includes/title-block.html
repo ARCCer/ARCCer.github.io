@@ -1,0 +1,9 @@
+<!-- Preserve the heading inside each custom intro instead of moving it above the page. -->
+<header id="title-block-header" class="quarto-title-block" hidden></header>
+<a id="skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a>
+<script>
+  // Quarto inserts the navbar before the main content and assigns a menu role to its button.
+  document.body.prepend(document.getElementById("skip-link"));
+  document.querySelector("main").tabIndex = -1;
+  document.querySelector('button.navbar-toggler[role="menu"]')?.removeAttribute("role");
+</script>

@@ -1,71 +1,40 @@
 ---
-title: "Industry Experience | Chuan (River) Zhu"
-page-layout: full
-title-block-banner: false
-description: "Research-relevant industry collaboration and internship experience by Chuan (River) Zhu in AI-enabled service operations, platform operations, and operational problem diagnosis."
-author: "Chuan (River) Zhu"
-keywords:
-  - industry collaboration
-  - AI-enabled service operations
-  - platform operations
-  - Alibaba customer operations
-  - service operations
-  - empirical operations management
+title: "Industry"
+description: "Chuan Zhu's academic research collaboration with Alibaba and Climate Corps fellowship with the Environmental Defense Fund and LONGi Green Energy."
 ---
 
 ::: {.home-page}
+::: {.page-intro}
+# Industry experience
 
-::: {.content-band}
-<div class="eyebrow">Industry Experience</div>
-
-# Industry Experience
-
-My industry experience supports my empirical research in AI-enabled service operations, platform operations, and operational decision-making.
-
-::: {.hero-links}
-[Alibaba Group](#alibaba-group){.link-button}
-[EDF & LONGi](#environmental-defense-fund-and-longi-green-energy){.link-button}
-[Research](research.qmd){.link-button}
-:::
+As an operations management researcher, I draw my questions from the decisions managers face in practice. Working alongside industry partners lets me test ideas under real operating constraints and bring the findings back to the people who can use them.
 :::
 
 ::: {.content-band}
-## Experience
+## Alibaba Group
 
-::: {.paper-list}
-::: {.paper-entry}
-### Alibaba Group
+### Research Scientist · Customer Operations Department
 
-<div class="paper-meta">Customer Operations Department | Research Scientist | Academic Research Collaboration | Hangzhou, China | July 2022 - Present</div>
+[Academic research collaboration · Hangzhou, China · July 2022–present]{.note-text}
 
-- Conduct embedded research on human-AI service system design, workforce management, and AI-enabled customer operations.
-- Collaborate with operational teams to design and evaluate field interventions using large-scale operational data, field experimentation, and causal inference.
-- Translate operational challenges into research questions and feasible empirical designs.
+At Alibaba, I work with the teams responsible for staffing and running customer service operations. Our collaboration spans three areas.
 
-**Research relevance:** This collaboration supports my research on AI-enabled customer service operations, human-AI collaboration, workforce management, and platform operations.
+- **Workforce management.** I use causal inference to develop algorithms that help teams manage the supply of customer service workers.
+- **Service operations.** I analyze operational records and design field experiments with teams to assess how changes in work processes affect service speed and quality.
+- **Human–AI collaboration.** I study how to divide tasks between workers and AI agents and when a person should take over a customer conversation.
 
-:::
-
-::: {.paper-entry}
-### Environmental Defense Fund and LONGi Green Energy
-
-<div class="paper-meta">Climate Corps Fellow | Xi'an, China | July 2021 - Oct. 2021</div>
-
-- Analyzed supplier carbon-management challenges and benchmarked green supply-chain practices.
-- Developed a supplier empowerment roadmap covering training, renewable-energy adoption, monitoring, and incentives.
-
-**Research relevance:** This experience is related to operational problem diagnosis, supplier-side analysis, benchmarking, and implementation-oriented sustainability work.
-
-[LONGi green supply chain public project page](https://www.longi.com/cn/sustainability/green-supply-chain/)
-
-:::
-:::
+[Field experiment on AI and human intervention at Taobao](research.qmd#agentic-ai-in-customer-service-operations)
 :::
 
 ::: {.content-band}
-## Research Connection
+## EDF and LONGi {#environmental-defense-fund-and-longi-green-energy}
 
-These roles help ground my academic work in operational settings where technology, workers, customers, and organizations interact. The Alibaba collaboration is most directly connected to my current agenda on AI-enabled service operations and platform operations. The EDF Climate Corps and LONGi experience adds broader exposure to supplier-side operational analysis and sustainability-oriented process improvement.
+### Climate Corps Fellow
+
+[Xi'an, China · July–October 2021]{.note-text}
+
+During my fellowship with the Environmental Defense Fund and LONGi Green Energy, I examined the challenges suppliers faced in managing carbon emissions and compared green supply chain practices across firms. I developed a plan for supplier training, renewable energy adoption, monitoring and incentives.
+
+[LONGi's green supply chain project (in Chinese)](https://www.longi.com/cn/sustainability/green-supply-chain/)
 :::
-
 :::

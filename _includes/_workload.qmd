@@ -1,0 +1,7 @@
+::: {.paper-meta}
+Working paper
+:::
+
+### Talk the Talk and Walk the Walk: An Empirical Study of Front-Office Communication and Back-Office Problem Solving Under Workload Pressure
+
+**Chuan Zhu**, Tom Fangyun Tan, and Tianjun Feng.

@@ -1,157 +1,75 @@
 ---
 title: "Chuan (River) Zhu"
-page-layout: full
-title-block-banner: false
-description: "Personal academic website of Chuan (River) Zhu, a PhD researcher studying AI, generative AI, AI agents, service operations, platform operations, human-AI collaboration, and empirical operations management."
-author: "Chuan (River) Zhu"
-image: assets/Figures/1.jpg
-keywords:
-  - AI
-  - generative AI
-  - AI agents
-  - operations management
-  - service operations
-  - platform operations
-  - human-AI collaboration
-  - empirical operations management
+description: "Chuan Zhu is a Ph.D. candidate at Fudan University. His research in empirical operations management examines how workers adapt to changes in workload and technology."
+image: assets/Figures/portrait.jpg
 ---
 
 ::: {.home-page}
 
 ::: {.hero-section}
 ::: {.hero-copy}
-<div class="eyebrow">Ph.D. Candidate | School of Management, Fudan University | Shanghai, China</div>
+::: {.eyebrow}
+Ph.D. Candidate · School of Management, Fudan University
+:::
 
 # Chuan (River) Zhu
 
-::: {.hero-links}
-[CV](cv.qmd){.link-button .primary}
-[Email](mailto:zhuc21@m.fudan.edu.cn){.link-button}
-[Google Scholar](https://scholar.google.com/citations?hl=en&user=8fi3wsAAAAAJ){.link-button}
-[Research](research.qmd){.link-button}
-[Industry](industry.qmd){.link-button}
-[ORCID](https://orcid.org/0009-0006-7660-3598){.link-button}
-[LinkedIn](https://www.linkedin.com/in/chuan-zhu-86692a169/){.link-button}
-[SSRN](https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=11527448){.link-button}
-:::
+I study how people adapt to changes in workload and technology. I’m especially interested in the work that performance measures miss.
 
+::: {.hero-links}
+[Job Market Paper](papers/Agentic%20AI%20and%20Human-in-the-Loop%20Interventions_2026-0511_corrected-original.pdf){.link-button .primary type="application/pdf" aria-label="Job Market Paper (PDF)"}
+[CV](cv/Chuan_CV.pdf){.link-button type="application/pdf" aria-label="CV (PDF)"}
+[Email](mailto:zhuc21@m.fudan.edu.cn){.link-button}
+:::
 :::
 
 ::: {.hero-photo-wrap}
-<img src="assets/Figures/1.jpg" alt="Portrait of Chuan (River) Zhu" class="hero-photo">
+<img src="assets/Figures/portrait.jpg" alt="Portrait of Chuan (River) Zhu" class="hero-photo" width="220" height="275">
 :::
 :::
 
 ::: {.content-band}
-## Bio
+## About Me {#bio}
 
-I am a Ph.D. Candidate in Business Artificial Intelligence at the School of Management, Fudan University, advised by Professor Tianjun Feng. My research focuses on human-AI work allocation and decision authority in service operations.
+I am a Ph.D. candidate in Business Artificial Intelligence at Fudan University's School of Management in Shanghai, advised by Professor Tianjun Feng. My field is [empirical operations management](research.qmd#research-agenda){#research-focus}.
 
-I study how generative AI, AI agents, and human-AI collaboration reshape work in service systems and digital platforms. I use field experiments, causal inference, machine learning, and LLM-based text analysis to examine how operational decisions and the allocation of work between humans and AI affect service performance.
+Working with operations teams often shapes the questions I ask. A manager can see how quickly a worker replies to a customer. What happens between replies is harder to see. I combine field experiments, activity records and text analysis to study how workers divide their attention and how those choices affect customers.
 
-My current research is also grounded in industry collaboration, especially in customer service and platform contexts where AI systems interact with workers, customers, and organizational decision rules.
+My [collaboration with Alibaba](industry.qmd#alibaba-group){#industry-experience} spans workforce management, service design and AI. I have also [worked as a teaching assistant](teaching-service.qmd#teaching-experience){#teaching-and-service} in MBA, master's and undergraduate courses.
 
+Outside of work, I enjoy traveling, cooking, and playing games. I especially value conversations with people from different cultures and the new perspectives they bring.
 :::
 
 ::: {.content-band}
-## Research Focus
-
-My research focuses on human-AI work design and decision authority, AI-enabled service systems and digital platforms, and the allocation of front-office communication and back-office problem-solving effort in service operations.
-
-::: {.stream-grid}
-::: {.stream-card}
-### GenAI and Service Operations
-
-How GenAI changes customer service workflows, service quality, escalation, and recovery in customer service and contact-center operations.
-:::
-
-::: {.stream-card}
-### AI Agents and Platform Operations
-
-How agentic AI systems operate inside platform-mediated service environments, including customer service operations and online service platforms.
-:::
-
-::: {.stream-card}
-### Human-AI Collaboration
-
-Human-in-the-loop intervention, escalation timing, AI failure recovery, and worker effort in hybrid service systems.
-:::
-:::
-:::
-
-::: {.content-band .paper-band}
-## Selected Working Papers
+## Working papers {#selected-working-papers}
 
 ::: {.paper-list}
 ::: {.paper-entry}
-<div class="paper-meta">(Job Market paper, *co-first authorship), major revision at <em>Operations Research</em></div>
+{{< include _includes/_agentic.qmd >}}
 
-### Agentic AI and Human-in-the-Loop Interventions: Field Experimental Evidence from Alibaba's Customer Service Operations
+Automation can affect even the work that people continue to do themselves. In a [randomized field experiment at Taobao](research.qmd#agentic-ai-in-customer-service-operations), workers supervised AI agents on some chats and handled the rest directly. Chats became shorter in both groups, but customer ratings fell for AI-eligible chats and rose for the remaining chats.
 
-Yiwei Wang\*, **Chuan Zhu**\*, Tianjun Feng, Lauren Xiaoyuan Lu, and Bingxin Jia.
-
-- **Third Prize, 2026 INFORMS Service Science Best Student Paper Competition.**
-- **Best Paper Nominee, CIST 2026.**
-
-This paper uses a randomized field experiment involving 647 workers and approximately 681,000 customer-service chats at Alibaba Taobao. Agentic AI reduces average chat duration but may lower customer ratings. Descriptive post-escalation analyses show more favorable outcomes after technical than emotional escalations, with differences in intervention timing and human effort.
-
-::: {.paper-links}
-[arXiv abstract](https://arxiv.org/abs/2605.14830)
-[SSRN author page](https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=11527448)
-[Paper PDF](<papers/Agentic AI and Human-in-the-Loop Interventions_2026-0511_corrected-original.pdf>)
-:::
+{{< include _includes/_recognition.qmd >}}
 :::
 
 ::: {.paper-entry}
-<div class="paper-meta">Working paper</div>
+{{< include _includes/_workload.qmd >}}
 
-### Talk the Talk and Walk the Walk: An Empirical Study of Front-Office Communication and Back-Office Problem Solving Under Workload Pressure
-
-**Chuan Zhu**, Tom Fangyun Tan, and Tianjun Feng.
-
-Using 3,965,028 live-chat sessions handled by 7,004 agents, this paper identifies within-session effort allocation as a mechanism linking workload to service performance. Workload has a U-shaped relationship with the share of effort devoted to customer communication. Counterfactual estimates suggest that rebalancing communication and back-office problem solving can shorten sessions, improve customer ratings, and reduce retrials without adding capacity.
-
+As workloads change, workers shift effort between talking to customers and solving their problems. In our [study of nearly four million chats](research.qmd#workload-and-effort-allocation-in-online-service), we estimate that ratings peak when workers devote about 64% of their active effort to communication. Repeat requests for the same issue are least frequent at about 53%.
 :::
 :::
-
-[View full research agenda and publications](research.qmd){.link-button}
-:::
-
-::: {.content-band .collaboration-band}
-## Industry Experience
-
-::: {.collab-grid}
-::: {.collab-item}
-### Alibaba Group
-
-Research Scientist, Customer Operations Department, July 2022 to present. This academic research collaboration focuses on human-AI service system design, workforce management, and AI-enabled customer operations, combining operational data, field experimentation, and causal inference.
-:::
-
-::: {.collab-item}
-### Environmental Defense Fund and LONGi Green Energy
-
-Climate Corps Fellow, July 2021 to Oct. 2021. This work examined supplier-side carbon-management challenges and green supply-chain opportunities.
-:::
-:::
-
-[View industry experience](industry.qmd){.link-button}
 :::
 
 ::: {.content-band}
-## Teaching and Service
-
-I have served as a teaching assistant for Operations Management, Data-Driven Market Analysis, Microeconomics, and Theories and Practices of Entrepreneurship across MBA, master's, and undergraduate courses.
-
-My teaching interests are Operations Management, Service Operations, Business Analytics, and AI in Business.
-
-[View teaching and service](teaching-service.qmd){.link-button}
-:::
-
-::: {.content-band .contact-band}
 ## Contact
 
-For research, collaboration, or teaching-related inquiries, please reach me by [email](mailto:zhuc21@m.fudan.edu.cn). You can also find my academic profiles on [Google Scholar](https://scholar.google.com/citations?hl=en&user=8fi3wsAAAAAJ), [ORCID](https://orcid.org/0009-0006-7660-3598), [LinkedIn](https://www.linkedin.com/in/chuan-zhu-86692a169/), and my [SSRN author page](https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=11527448).
+[zhuc21@m.fudan.edu.cn](mailto:zhuc21@m.fudan.edu.cn) · Shanghai, China
 
+::: {.profile-links}
+[Google Scholar](https://scholar.google.com/citations?hl=en&user=8fi3wsAAAAAJ)
+[ORCID](https://orcid.org/0009-0006-7660-3598)
+[LinkedIn](https://www.linkedin.com/in/chuan-zhu-86692a169/)
+[SSRN author page](https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=11527448)
 :::
-
+:::
 :::

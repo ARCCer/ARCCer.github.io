@@ -1,0 +1,5 @@
+::: {.recognition}
+- **[WISE 2026](https://wiseconf2026.github.io/WISE-2026-Program.pdf?v=20261214)** · Best Paper Nominee
+- **[INFORMS 2026](https://www.informs.org/Recognizing-Excellence/Community-Prizes/Service-Science-Section/IBM-Best-Student-Paper-Award-Competition)** · Third Prize, Service Science Best Student Paper Competition
+- **[CIST 2026](https://cist2026.github.io/program/)** · Best Paper Nominee
+:::

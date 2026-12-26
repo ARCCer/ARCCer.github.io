@@ -31,6 +31,9 @@ jobs:
       - name: Render Quarto website
         run: quarto render
 
+      - name: Check public files, links and metadata
+        run: python3 checks/check_site.py
+
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
 

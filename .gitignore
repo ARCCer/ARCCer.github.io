@@ -1,3 +1,55 @@
+# Private applications, canonical records and draft biographies
+/job_market/
+/schools/
+/Profiles/
+/source/
+/bio/
+private/
+
+# Local planning records, generated documents and scratch work
+/CONTENT_TODO.md
+/WEBSITE_REDESIGN_PLAN.md
+/.planning/
+/output/
+/tmp/
+
+# Keep portrait originals local. Allow the two website image paths.
+/assets/Figures/*
+!/assets/Figures/1.jpg
+!/assets/Figures/portrait.jpg
+
+# Only the public CV source and its two TeX inputs belong in Git.
+/cv/*
+!/cv/public.tex
+!/cv/preamble.tex
+!/cv/sections/
+/cv/sections/*
+!/cv/sections/teaching.tex
+
+# Unpublished manuscripts and supporting files
+/papers/*
+
+# Office documents, PDFs and application archives saved elsewhere.
+# Match mixed-case extensions even on case-sensitive file systems.
+~$*
+.~lock.*#
+*.[dD][oO][cC]
+*.[dD][oO][cC][xXmM]
+*.[xX][lL][sS]
+*.[xX][lL][sS][xXmMbB]
+*.[pP][pP][tT]
+*.[pP][pP][tT][xXmM]
+*.[oO][dD][tTsSpP]
+*.[rR][tT][fF]
+*.[pP][dD][fF]
+*.[zZ][iI][pP]
+*.7[zZ]
+*.[rR][aA][rR]
+
+# Public downloads only. Keep these exact paths in sync with _quarto.yml.
+!/cv/Chuan_CV.pdf
+!/papers/Agentic AI and Human-in-the-Loop Interventions_2026-0511_corrected-original.pdf
+
 # LaTeX build files
 *.aux
 *.fdb_latexmk
@@ -10,10 +62,8 @@
 .DS_Store
 Thumbs.db
 
-
+# Quarto local preview/build output
 /.quarto/
 **/*.quarto_ipynb
-
-# Quarto local preview/build output
 /_site/
 .quarto-preview.*.log

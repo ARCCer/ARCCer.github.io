@@ -1,90 +1,44 @@
 ---
-title: "Teaching & Service | Chuan (River) Zhu"
-page-layout: full
-title-block-banner: false
-description: "Teaching assistant experience, conference presentations, and academic honors for Chuan (River) Zhu."
-author: "Chuan (River) Zhu"
-keywords:
-  - teaching assistant
-  - operations management teaching
-  - conference presentations
-  - empirical operations management
-  - academic honors
+title: "Teaching & Honors"
+description: "Chuan Zhu's teaching assistant experience in operations management, market analysis, economics and entrepreneurship, with selected academic honors."
 ---
 
 ::: {.home-page}
+::: {.page-intro}
+# Teaching & Honors
 
-::: {.content-band}
-<div class="eyebrow">Teaching & Service</div>
-
-# Teaching & Service
-
-My teaching experience spans operations management, market analytics, economics, and entrepreneurship.
-
-::: {.hero-links}
-[Teaching](#teaching-experience){.link-button}
-[Presentations](#conference-presentations){.link-button}
-[Honors](#honors-fellowships-and-awards){.link-button}
-[Homepage contact section](index.qmd#contact){.link-button}
-:::
+My teaching interests include operations management, service operations, business analytics and AI in business.
 :::
 
 ::: {.content-band}
-## Teaching Experience
+## Teaching experience
 
-My teaching experience is currently represented by teaching assistant roles across operations management, market analytics, economics, and entrepreneurship courses.
+### Teaching assistant
 
-**Teaching interests:** Operations Management; Service Operations; Business Analytics; AI in Business.
-
-::: {.paper-list}
-::: {.paper-entry}
-### Operations Management
-
-Teaching Assistant, MBA, Spring 2022.
-:::
-
-::: {.paper-entry}
-### Data-Driven Market Analysis
-
-Teaching Assistant, Master's, Fall 2021.
-:::
-
-::: {.paper-entry}
-### Microeconomics
-
-Teaching Assistant, Undergraduate, Spring 2019.
-:::
-
-::: {.paper-entry}
-### Theories and Practices of Entrepreneurship
-
-Teaching Assistant, Undergraduate, Spring 2019.
-:::
+::: {.course-table}
+| Course | Level | Term |
+|:-------|:------|:-----|
+| Operations Management | MBA | Spring 2022 |
+| Data-Driven Market Analysis | Master's | Fall 2021 |
+| Microeconomics | Undergraduate | Spring 2019 |
+| Theories and Practices of Entrepreneurship | Undergraduate | Spring 2019 |
 :::
 :::
 
 ::: {.content-band}
-## Conference Presentations
+## Honors and fellowships {#honors-fellowships-and-awards}
 
-### Agentic AI and Human-in-the-Loop Interventions: Field Experimental Evidence from Alibaba's Customer Service Operations
+### Paper recognition
 
-- **INFORMS Annual Meeting, 2026:** Service Science Best Student Paper Competition Finalist Session. Scheduled for November 2, 2026, 2:45-4:00 PM (San Francisco local time), Moscone South 20, Hall E.
-- **POMS Annual Meeting, 2026:** Accepted for presentation.
-- **CIST, 2026:** Accepted for presentation.
-- **WISE, 2026:** Accepted for presentation.
+[Agentic AI and Human-in-the-Loop Interventions](research.qmd#agentic-ai-in-customer-service-operations)
 
-### Talk the Talk and Walk the Walk: An Empirical Study of Front-Office Communication and Back-Office Problem Solving Under Workload Pressure
+{{< include _includes/_recognition.qmd >}}
 
-- **POMS-HK, 2026.**
+### Fellowships and scholarships
+
+- **Environmental Defense Fund** · Climate Corps Fellow, 2021
+- **Fudan University, School of Management** · Outstanding Academic Scholarship, 2019
+
+[Conference presentations on the Research page](research.qmd#selected-presentations){#conference-presentations}
 :::
-
-::: {.content-band .contact-band}
-## Honors, Fellowships, and Awards
-
-- **Best Paper Nominee, CIST 2026**, for "Agentic AI and Human-in-the-Loop Interventions: Field Experimental Evidence from Alibaba's Customer Service Operations."
-- **Third Prize, 2026 INFORMS Service Science Best Student Paper Competition**, for "Agentic AI and Human-in-the-Loop Interventions: Field Experimental Evidence from Alibaba's Customer Service Operations."
-- **Climate Corps Fellow**, Environmental Defense Fund, 2021.
-- **Outstanding Academic Scholarship**, School of Management, Fudan University, 2019.
-:::
-
 :::
