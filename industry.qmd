@@ -7,7 +7,7 @@ description: "Chuan Zhu's academic research collaboration with Alibaba and Clima
 ::: {.page-intro}
 # Industry experience
 
-As an operations management researcher, I draw my questions from the decisions managers face in practice. Working alongside industry partners lets me test ideas under real operating constraints and bring the findings back to the people who can use them.
+My experience in industry has shaped my [research philosophy](research.qmd#research-philosophy). Working alongside practitioners has taught me to ask what drives the problems we encounter and how we can use that understanding to change the way we work.
 :::
 
 ::: {.content-band}
@@ -17,13 +17,11 @@ As an operations management researcher, I draw my questions from the decisions m
 
 [Academic research collaboration · Hangzhou, China · July 2022–present]{.note-text}
 
-At Alibaba, I work with the teams responsible for staffing and running customer service operations. Our collaboration spans three areas.
+I work with Alibaba’s customer operations teams to improve how they staff, deliver and evaluate customer service.
 
-- **Workforce management.** I use causal inference to develop algorithms that help teams manage the supply of customer service workers.
-- **Service operations.** I analyze operational records and design field experiments with teams to assess how changes in work processes affect service speed and quality.
-- **Human–AI collaboration.** I study how to divide tasks between workers and AI agents and when a person should take over a customer conversation.
-
-[Field experiment on AI and human intervention at Taobao](research.qmd#agentic-ai-in-customer-service-operations)
+- **Workforce planning and scheduling.** I work with operations teams to determine how many conversations an agent should handle at once. I use causal inference to develop scheduling algorithms and design A/B tests to evaluate them.
+- **Service quality.** I study how agents and supervisors use feedback from AI-assisted quality reviews to address service problems and whether those changes improve subsequent customer interactions.
+- **AI and human supervision.** Together with business teams, I define measures of service speed and customer experience and design field experiments to evaluate AI deployment. I analyze conversations to understand when people intervene and how they help resolve issues.
 :::
 
 ::: {.content-band}
@@ -33,7 +31,11 @@ At Alibaba, I work with the teams responsible for staffing and running customer 
 
 [Xi'an, China · July–October 2021]{.note-text}
 
-During my fellowship with the Environmental Defense Fund and LONGi Green Energy, I examined the challenges suppliers faced in managing carbon emissions and compared green supply chain practices across firms. I developed a plan for supplier training, renewable energy adoption, monitoring and incentives.
+Through the Environmental Defense Fund’s Climate Corps program, I worked with LONGi Green Energy on supplier emissions, part of the company’s Scope 3 footprint. We wanted to understand what support suppliers needed to measure and reduce their emissions.
+
+- **Supplier assessment.** I helped design a supplier survey and examined barriers to managing carbon emissions across the supply chain.
+- **Industry benchmarking.** I compared how leading companies worked with suppliers to track emissions and adopt lower-carbon practices.
+- **Implementation planning.** I helped develop a plan for supplier training, renewable energy adoption, emissions monitoring and incentives. We presented the recommendations to LONGi’s management.
 
 [LONGi's green supply chain project (in Chinese)](https://www.longi.com/cn/sustainability/green-supply-chain/)
 :::

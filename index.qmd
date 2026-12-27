@@ -1,6 +1,6 @@
 ---
 title: "Chuan (River) Zhu"
-description: "Chuan Zhu is a Ph.D. candidate at Fudan University. His research in empirical operations management examines how workers adapt to changes in workload and technology."
+description: "Chuan Zhu is a Ph.D. candidate at Fudan University. He uses field experiments and operational data to study how people and organizations make decisions."
 image: assets/Figures/portrait.jpg
 ---
 
@@ -14,7 +14,7 @@ Ph.D. Candidate · School of Management, Fudan University
 
 # Chuan (River) Zhu
 
-I study how people adapt to changes in workload and technology. I’m especially interested in the work that performance measures miss.
+I study how people and organizations make decisions. My research often begins with a puzzle in practice that challenges an assumption in theory.
 
 ::: {.hero-links}
 [Job Market Paper](papers/Agentic%20AI%20and%20Human-in-the-Loop%20Interventions_2026-0511_corrected-original.pdf){.link-button .primary type="application/pdf" aria-label="Job Market Paper (PDF)"}
@@ -31,9 +31,9 @@ I study how people adapt to changes in workload and technology. I’m especially
 ::: {.content-band}
 ## About Me {#bio}
 
-I am a Ph.D. candidate in Business Artificial Intelligence at Fudan University's School of Management in Shanghai, advised by Professor Tianjun Feng. My field is [empirical operations management](research.qmd#research-agenda){#research-focus}.
+I am a Ph.D. candidate in Business Artificial Intelligence at Fudan University's School of Management in Shanghai, advised by Professor Tianjun Feng. My [research](research.qmd#research-agenda){#research-focus} draws on empirical operations management to examine how people organize their work and adapt to new technologies.
 
-Working with operations teams often shapes the questions I ask. A manager can see how quickly a worker replies to a customer. What happens between replies is harder to see. I combine field experiments, activity records and text analysis to study how workers divide their attention and how those choices affect customers.
+One question behind my current work is what happens between replies in a customer service chat. I combine field experiments, activity records and text analysis to study how workers divide their attention and how those choices affect customers.
 
 My [collaboration with Alibaba](industry.qmd#alibaba-group){#industry-experience} spans workforce management, service design and AI. I have also [worked as a teaching assistant](teaching-service.qmd#teaching-experience){#teaching-and-service} in MBA, master's and undergraduate courses.
 

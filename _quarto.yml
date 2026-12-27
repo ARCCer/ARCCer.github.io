@@ -13,6 +13,7 @@ project:
     - "assets/Figures/portrait.jpg"
     - "cv/Chuan_CV.pdf"
     - "papers/Agentic AI and Human-in-the-Loop Interventions_2026-0511_corrected-original.pdf"
+    - "!private/**"
     - "!schools/**"
     - "!output/**"
     - "!tmp/**"
@@ -23,7 +24,7 @@ author: "Chuan (River) Zhu"
 
 website:
   title: "Chuan (River) Zhu"
-  description: "Chuan Zhu is a Ph.D. candidate at Fudan University conducting research in empirical operations management."
+  description: "Chuan Zhu is a Ph.D. candidate at Fudan University studying decision-making, work design and technology in organizations."
   site-url: "https://chuanzhu.site/"
   repo-url: "https://github.com/ARCCer/ARCCer.github.io"
   open-graph: true
